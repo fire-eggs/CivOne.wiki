@@ -17,7 +17,7 @@ Notes on the contents of the SRC folder. "POCO" means "Plain Old C# Objects".
 * Screens - screens, dialogs, reports, sub-panels, etc
 * Tasks - GameTask classes
 * Tiles - POCOS for terrain tiles. Guts are in `BaseTile.cs` and `TileExtensions.cs`
-* Units  - POCOs for units. The guts are in `BaseUnit.cs`, `BaseUnitLand.cs`, `BaseUnitSea.cs`, `BaseUnitAir.cs`
+* Units  - POCOs for units. The guts are in `BaseUnit.cs`, `BaseUnitLand.cs`, `BaseUnitSea.cs`, `BaseUnitAir.cs` (except `Diplomat.cs` and `Caravan.cs` which each have special logic).
 * UserInterface - menu related classes
 * Wonders  - POCOs for Wonders. The guts are in `BaseWonder.cs`
 
@@ -30,10 +30,10 @@ Notes on the contents of the SRC folder. "POCO" means "Plain Old C# Objects".
 * City.cs - object for a city instance
 * Common.cs - assorted helper functions, game data
 * Extensions.cs - assorted helper extensions
-* Game.cs
+* Game.cs - game data and related
 * Game.LoadSave.cs
-* Game.NewGame.cs
-* GameTask.cs
+* Game.NewGame.cs - set up a new game
+* GameTask.cs - a task to be performed, and the management thereof (see Tasks folder above)
 * ICivilopedia.cs
 * IProduction.cs
 * IRuntime.cs
@@ -41,13 +41,13 @@ Notes on the contents of the SRC folder. "POCO" means "Plain Old C# Objects".
 * Map.cs - the game map (array of tiles) and related functions
 * Map.Generate.cs - random world generation
 * Map.LoadSave.cs
-* Player.cs
+* Player.cs - a game player (both human and AI)
 * Plugin.cs
-* Random.cs
+* Random.cs - the Microprose conformant random number generator
 * Reflect.cs
 * RuntimeHandler.cs
 * RuntimeSettings.cs
 * SaveDataAdapter.cs
 * SaveDataAdapter.Get.cs
 * SaveDataAdapter.Set.cs
-* Settings.cs
+* Settings.cs - game options
