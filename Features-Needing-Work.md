@@ -10,7 +10,7 @@ Known areas of missing functionality or that need to be examined:
 * Force Democracy civilization into revolution on extended city disorder [City.cs, NewTurn()]
 * accumulate & show game replay
 * civilization rankings & announcement
-* land barbarian spawning [in progress?]
+* land barbarian spawning
 * civilization score
 * powergraph
 * demographics
@@ -25,6 +25,6 @@ Known areas of missing functionality or that need to be examined:
 Specifically in the AI:
 * city production
 * science advances
-* movement [in progress]
+* movement
 * barbarian logic
 
