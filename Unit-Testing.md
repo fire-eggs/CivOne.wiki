@@ -23,7 +23,7 @@ another game instance.
 The following will establish a game with a known initial state. For
 examples, see TestsBase.cs and TestsBase2.cs.
 
-1. Set the random number seed.
+1. Set the random number seed via a `RuntimeSettings` instance.
 1. Create a `MockRuntime` instance
 1. Instantiate a `Map` instance (i.e. load 'Earth') and wait for it to 
 complete.
