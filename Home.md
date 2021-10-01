@@ -6,4 +6,3 @@ You may also wish to examine the PDF and java files in the docs/CivFanatics fold
 
 If you have any corrections or questions about the material in this wiki, please submit an [issue](https://github.com/fire-eggs/CivOne/issues)!
 
-this is a test
